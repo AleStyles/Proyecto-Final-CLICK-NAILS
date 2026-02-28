@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login - Manicuristas App</title>
+  <style>
+    body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background-color: #f0f2f5; margin: 0; }
+    .login-container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 300px; }
+    input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+    button { width: 100%; padding: 10px; background-color: #d81b60; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    .link { display: block; margin-top: 15px; text-align: center; color: #1976d2; text-decoration: none; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2 style="text-align: center;">Bienvenido</h2>
+    <input type="email" id="correo" placeholder="Correo electrónico">
+    <input type="password" id="contraseña" placeholder="Contraseña">
+    <button id="btn-login">Ingresar</button>
+    <a href="registro.html" class="link">¿No tienes cuenta? Regístrate aquí</a>
+    <p id="mensaje" style="text-align: center; color: red;"></p>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

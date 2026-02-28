@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Manicurista</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background-color: #f9f9f9; }
+    h1 { color: #d81b60; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+    th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+    th { background-color: #fce4ec; }
+    .btn-confirmar { background-color: #4CAF50; color: white; border: none; padding: 5px 10px; cursor: pointer; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <h1>Bienvenida, <span id="nombre-manicurista"></span></h1>
+  <p style="font-size: 1.2em;">Tienes <strong id="contador-pendientes" style="color: #d81b60;">0</strong> citas por confirmar.</p>
+  <button onclick="cerrarSesion()">Cerrar Sesión</button>
+
+  <h2>Mi Agenda de Citas</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Cliente</th>
+        <th>Servicio</th>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Estado</th>
+        <th>Acción</th>
+      </tr>
+    </thead>
+    <tbody id="tabla-citas">
+      </tbody>
+  </table>
+
+  <script src="manicurista.js"></script>
+</body>
+</html>
